@@ -39,7 +39,7 @@ function ResearchAssistant() {
     setLoading(true);
 
     try {
-      const response = await fetch(API_RES, {
+      const response = await fetch(`${API_RES}`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
